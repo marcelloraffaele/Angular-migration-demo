@@ -1,0 +1,11 @@
+<h2>Todos</h2>
+
+<input [(ngModel)]="newTodo" placeholder="New todo" />
+<button (click)="add()">Add</button>
+
+<ul>
+  <li *ngFor="let t of todos">
+    <input type="checkbox" [checked]="t.completed" (change)="toggle(t.id)" />
+    {{ t.title }}
+  </li>
+</ul>
