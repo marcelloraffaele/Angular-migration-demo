@@ -1,9 +1,12 @@
 import { Component, OnInit } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { TodoService } from '../services/todo.service';
 import { Todo } from '../models/todo.model';
 
 @Component({
   selector: 'app-todos',
+  standalone: true,
+  imports: [FormsModule],
   templateUrl: './todos.component.html'
 })
 export class TodosComponent implements OnInit {

@@ -4,8 +4,10 @@
 <button (click)="add()">Add</button>
 
 <ul>
-  <li *ngFor="let t of todos">
-    <input type="checkbox" [checked]="t.completed" (change)="toggle(t.id)" />
-    {{ t.title }}
-  </li>
+  @for (t of todos; track t.id) {
+    <li>
+      <input type="checkbox" [checked]="t.completed" (change)="toggle(t.id)" />
+      {{ t.title }}
+    </li>
+  }
 </ul>

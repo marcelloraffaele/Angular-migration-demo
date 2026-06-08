@@ -6,7 +6,7 @@ import { Todo } from '../models/todo.model';
 export class TodoService {
 
   private todos$ = new BehaviorSubject<Todo[]>([
-    { id: 1, title: 'Learn Angular 12', completed: false }
+    { id: 1, title: 'Learn Angular 20', completed: false }
   ]);
 
   getTodos() {
